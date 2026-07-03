@@ -1,0 +1,11 @@
+server:
+  port: 8081
+spring:
+  datasource:
+    url: jdbc:dm://10.83.44.23:5236/SCSP
+    username: SCSP
+    password: Dameng@8888
+    driver-class-name: dm.jdbc.driver.DmDriver
+test:
+  name: ceshi
+  age: 18
